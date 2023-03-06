@@ -250,25 +250,45 @@
         len(list)
         '''
    ## Изменение элементов в списке
-        '''python
-        motorcycles = ['honda', 'yamaha', 'suzuki']
-        print(motorcycles)
-        motorcycles[0] = 'ducati'
-        print(motorcycles)
-        '''
+   Ввод значения по индексу в списке заменяет его
+      ```python
+      motorcycles = ['honda', 'yamaha', 'suzuki']
+      print(motorcycles)
+      motorcycles[0] = 'ducati'
+      print(motorcycles)
+      ```
    ## Добавление элементов в список
    Метод append() в точке присоединяет строку 'ducati' в конец списка, другие элементы в списке при этом остаются неизменными:
      ```python
      motorcycles = ['honda', 'yamaha', 'suzuki']
      motorcycles.append('ducati')
      print(motorcycles)
-     '''
-        ### Вставка элементов в список
-        # Метод insert() позволяет добавить новый элемент в произвольную позицию списка. Для этого следует указать индекс и значение нового элемента.
+     ```
+   ### Вставка элементов в список
+   Метод insert() позволяет добавить новый элемент в произвольную позицию списка. Для этого следует указать индекс и значение нового элемента.
+      ```python
+      motorcycles = ['honda', 'yamaha', 'suzuki']
+      motorcycles.insert(0, 'ducati')
+      print(motorcycles)
+      ```
+      ## Удаление элементов из списка
+      Есть 2 способа. Команда del и метод pop().
+      Команда del удаляет по номеру индекса.
+      ```python del motorcycles[0]```
+      Метод pop() удаляет последний элемент из списка, но позволяет работать с ним после удаления. Удалим мотоцикл из списка:
+      ```python
+      motorcycles = ['honda', 'yamaha', 'suzuki']
+      print(motorcycles)
+      popped_motorcycle = motorcycles.pop()
+      print(motorcycles)
+      print(popped_motorcycle)
+      ```
 
-        motorcycles = ['honda', 'yamaha', 'suzuki']
-        motorcycles.insert(0, 'ducati')
-        print(motorcycles)
+Если вам известна позиция элемента, который должен быть удален из списка, вос-
+пользуйтесь командой del.
+
+
+
 
         # Множество (set): в фигурных скобках, элементы выглядят как в списке,
         # но не могут повторяться:
