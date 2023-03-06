@@ -264,17 +264,19 @@
      motorcycles.append('ducati')
      print(motorcycles)
      ```
-   ### Вставка элементов в список
+   ## Вставка элементов в список
    Метод insert() позволяет добавить новый элемент в произвольную позицию списка. Для этого следует указать индекс и значение нового элемента.
-      ```python
-      motorcycles = ['honda', 'yamaha', 'suzuki']
-      motorcycles.insert(0, 'ducati')
-      print(motorcycles)
-      ```
-      ## Удаление элементов из списка
-      Есть 2 способа. Команда del и метод pop().
-      Команда del удаляет по номеру индекса.
-      ```python del motorcycles[0]```
+   ```python
+   motorcycles = ['honda', 'yamaha', 'suzuki']
+   motorcycles.insert(0, 'ducati')
+   print(motorcycles)
+   '''
+   ## Удаление элементов из списка
+   Есть 2 способа. Команда del и метод pop().
+   Команда del удаляет по номеру индекса.
+   ```python
+   del motorcycles[0]
+   ```
       Метод pop() удаляет последний элемент из списка, но позволяет работать с ним после удаления. Удалим мотоцикл из списка:
       ```python
       motorcycles = ['honda', 'yamaha', 'suzuki']
