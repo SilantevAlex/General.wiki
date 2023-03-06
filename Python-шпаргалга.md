@@ -246,12 +246,32 @@
         
         ```python
         # Список (list): в квадратных скобках:
-        bicycles = ['trek', 'cannondale', 'redline', 'specialized']
+        list = ['one', 'two', 'three', 'four']
         # Первый элемент списка 
-        bicycles[0]
+        list[0]
         # Размер списка
         len(list)
+
+        # Изменение элементов в списке
+        motorcycles = ['honda', 'yamaha', 'suzuki']
+        print(motorcycles)
+        motorcycles[0] = 'ducati'
+        print(motorcycles)
+
+        # Добавление элементов в список
+        # Метод append() в точке присоединяет строку 'ducati' в конец списка, другие элементы в списке при этом остаются неизменными:
+        motorcycles = ['honda', 'yamaha', 'suzuki']
+        motorcycles.append('ducati')
+        print(motorcycles)
+
+
         
+        
+        ### Методы со списками
+        Изм
+
+
+
         # Множество (set): в фигурных скобках, элементы выглядят как в списке,
         # но не могут повторяться:
         sleep_set = {
