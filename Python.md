@@ -242,28 +242,28 @@
 - **Коллекции:** Словари, Множества, Кортеж и Списки
     - Коллекция: Проверить, есть ли в коллекции определённый элемент, можно условной конструкцией `if` с оператором `in`.
    Списки записываются в квадратных скобках        
-        ```python
-        list = ['one', 'two', 'three', 'four']
-        # Первый элемент списка 
-        list[0]
-        # Размер списка
-        len(list)
-        '''
+   ```python
+   list = ['one', 'two', 'three', 'four']
+   # Первый элемент списка 
+   list[0]
+   # Размер списка
+   len(list)
+   ```
    ## Изменение элементов в списке
    Ввод значения по индексу в списке заменяет его
-      ```python
-      motorcycles = ['honda', 'yamaha', 'suzuki']
-      print(motorcycles)
-      motorcycles[0] = 'ducati'
-      print(motorcycles)
-      ```
+   ```python
+   motorcycles = ['honda', 'yamaha', 'suzuki']
+   print(motorcycles)
+   motorcycles[0] = 'ducati'
+   print(motorcycles)
+   ```
    ## Добавление элементов в список
    Метод append() в точке присоединяет строку 'ducati' в конец списка, другие элементы в списке при этом остаются неизменными:
-     ```python
-     motorcycles = ['honda', 'yamaha', 'suzuki']
-     motorcycles.append('ducati')
-     print(motorcycles)
-     ```
+  ```python
+  motorcycles = ['honda', 'yamaha', 'suzuki']
+  motorcycles.append('ducati')
+  print(motorcycles)
+  ```
    ## Вставка элементов в список
    Метод insert() позволяет добавить новый элемент в произвольную позицию списка. Для этого следует указать индекс и значение нового элемента.
    ```python
@@ -284,8 +284,12 @@
    popped_motorcycle = motorcycles.pop()
    print(motorcycles)
    print(popped_motorcycle)
+   # практический пример
+   motorcycles = ['honda', 'yamaha', 'suzuki']
+   last_owned = motorcycles.pop()
+   print("The last motorcycle I owned was a " + last_owned.title() + ".")
    ```
-
+  
 
 
 
